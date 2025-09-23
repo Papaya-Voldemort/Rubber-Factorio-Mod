@@ -1,6 +1,6 @@
 {
   "name": "rubber",
-  "version": "0.0.1",
+  "version": "0.1.6",
   "factorio_version": "2.0.66",
   "title": "Rubber",
   "author": "SandersonFan",
@@ -8,5 +8,6 @@
     "base >= 2.0.66",
     "boblibrary >= 2.0.0",
     "bobgreenhouse >= 2.0.1"
-  ]
+  ],
+    "description": "Adds rubber to the base game with help from Bobs Mods."
 }
